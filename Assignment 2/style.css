@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #5168cd,
+        #451baf
+    );
+}
+.login-card {
+    background-color: white;
+    width: 420px;
+    padding: 30px;
+    border-radius: 10px;
+}
+.register-card {
+    background-color: white;
+    width: 420px;
+    padding: 25px 30px;
+    border-radius: 15px;
+}
+
+h1{
+    color: #333;
+    margin-bottom: 5px;
+}
+a{
+    color: #0a34eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+@media(max-width: 500px) {
+
+    .login-card,
+    .register-card {
+        width: 95%;
+        padding: 20px;
+    }
+
+}

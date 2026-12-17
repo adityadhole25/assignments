@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+}
+
+header{
+    background-color: #0f325a;
+    color: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2{
+    font-size: 22px;
+}
+
+.logo p{
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    
+}
+
+nav a:hover {
+    color: #ffc83d;
+}
+
+.hero {
+    height: 350px;
+    background-image: linear-gradient(
+        rgba(10, 30, 55, 0.75),
+        rgba(10, 30, 55, 0.75)
+    ),
+    url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjZVQNcGXAzz7Ix2P8_iZP4bpX_Lq1dOy36VeQ34mbrHwD_bpEFsFwsceh&s=10);
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #f89e0c;
+    color: #15365c;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+
+.courses {
+    text-align: center;
+    padding: 45px 7%;
+}
+
+.courses h2 {
+    color: #15365c;
+    margin-bottom: 10px;
+}
+
+.courses > p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.course-card {
+    background-color: white;
+    padding: 25px 15px;
+    width: 33.33%;
+    border-radius: 7px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+
+}
+
+.course-card h1 {
+    margin-bottom: 12px;
+}
+
+.course-card h3 {
+    color: #15365c;
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Admission Section */
+.admission {
+    background-color: #eaf1f9;
+    padding: 40px 15px;
+    text-align: center;
+}
+
+.admission h2 {
+    color: #15365c;
+    margin-bottom: 8px;
+}
+
+.admission > p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+form {
+    background-color: white;
+    max-width: 450px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+form label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #15365c;
+    margin-bottom: 6px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #15365c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #24598d;
+}
+
+footer {
+    background-color: #15365c;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 7px;
+}
+
+footer hr {
+    margin: 15px 0;
+    border: 0;
+    border-top: 1px solid #45617e;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .course-container {
+        flex-direction: column;
+    }
+
+    .course-card {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+    }
+}

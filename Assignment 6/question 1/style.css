@@ -1,0 +1,22 @@
+
+body {
+    background-color: #f2f5fa;
+}
+
+.counter-box {
+    max-width: 550px;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#count {
+    font-size: 65px;
+    font-weight: bold;
+    background-color: #eeeeee;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 25px 0;
+}
